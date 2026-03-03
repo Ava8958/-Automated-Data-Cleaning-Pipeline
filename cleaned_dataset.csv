@@ -1,0 +1,55 @@
+employee_id,first_name,last_name,age,gender,department,city,state,hire_date,salary,performance_score,email,phone,years_experience,employee_id_outlier_flag,age_outlier_flag,salary_outlier_flag,performance_score_outlier_flag,years_experience_outlier_flag
+1,John,Smith,35.0,Male,Engineering,New York,NY,2020-01-15,85000.0,4.2,john.smith@email.com,555-0101,10,False,False,False,False,False
+2,Jane,Doe,28.0,Female,Marketing,New York,NY,2019-01-15,72000.0,3.8,jane.doe@email.com,555-0102,5,False,False,False,False,False
+3,Robert,Johnson,45.0,Male,Sales,Los Angeles,CA,2018-03-22,95000.0,4.5,robert.j@email.com,555-0103,20,False,False,False,False,False
+4,Emily,Williams,36.0,Female,Engineering,Chicago,IL,2021-03-15,88000.0,4.0,emily.w@email.com,555-0104,8,False,False,False,False,False
+5,Michael,Brown,32.0,Male,Hr,Houston,TX,2019-07-01,67000.0,3.5,michael.b@email.com,555-0105,7,False,False,False,False,False
+6,Sarah,Davis,29.0,Female,Marketing,New York,NY,2020-03-01,71000.0,4.0,sarah.d@email.com,555-0106,4,False,False,False,False,False
+7,David,Miller,63.5,Male,Engineering,Los Angeles,CA,2017-11-30,92000.0,4.3,david.m@email.com,555-0107,15,False,True,False,False,False
+8,Lisa,Wilson,36.0,Female,Sales,Chicago,IL,2018-11-30,81500.0,3.9,lisa.w@email.com,555-0108,12,False,False,False,False,False
+9,James,Moore,38.0,Male,Hr,Houston,TX,2020-05-10,65000.0,3.2,james.m@email.com,555-0109,9,False,False,False,False,False
+10,Jennifer,Taylor,36.0,Female,Engineering,San Francisco,CA,2021-05-10,105000.0,4.7,jennifer.t@email.com,555-0110,14,False,False,False,False,False
+11,William,Anderson,55.0,Male,Sales,New York,NY,2016-08-20,128000.0,4.1,william.a@email.com,555-0111,25,False,False,True,False,False
+12,Jessica,Thomas,36.0,Female,Marketing,Los Angeles,CA,2019-08-20,78000.0,3.6,jessica.t@email.com,555-0112,6,False,False,False,False,False
+13,Daniel,Jackson,42.0,Male,Engineering,Chicago,IL,2018-01-05,91000.0,4.0,daniel.j@email.com,555-0113,18,False,False,False,False,False
+14,Amanda,White,31.0,Male,Hr,Houston,TX,2020-05-01,63000.0,3.4,amanda.w@email.com,555-0114,5,False,False,False,False,False
+15,Christopher,Harris,36.0,Male,Marketing,San Francisco,CA,2021-03-15,69000.0,3.7,chris.h@email.com,555-0115,3,False,False,False,False,False
+16,Michelle,Martin,36.0,Female,Sales,New York,NY,2017-03-15,87000.0,4.4,michelle.m@email.com,555-0116,11,False,False,False,False,False
+17,Matthew,Garcia,48.0,Male,Engineering,Los Angeles,CA,2019-09-12,98000.0,4.6,matt.g@email.com,555-0117,22,False,False,False,False,False
+18,Laura,Martinez,27.0,Female,Hr,Chicago,IL,2020-09-12,61000.0,3.1,laura.m@email.com,555-0118,3,False,False,False,False,False
+19,Andrew,Robinson,36.0,Male,Marketing,Houston,TX,2017-06-25,81500.0,3.8,andrew.r@email.com,555-0119,8,False,False,False,False,False
+20,Stephanie,Clark,33.0,Female,Sales,San Francisco,CA,2018-06-25,82000.0,4.0,steph.c@email.com,555-0120,9,False,False,False,False,False
+21,Joshua,Rodriguez,41.0,Male,Engineering,New York,NY,2020-02-28,93000.0,4.2,josh.r@email.com,555-0121,16,False,False,False,False,False
+22,Nicole,Lewis,26.0,Female,Hr,Los Angeles,CA,2021-02-28,59000.0,3.3,nicole.l@email.com,555-0122,2,False,False,False,False,False
+23,Ryan,Lee,37.0,Male,Sales,Chicago,IL,2016-12-10,84000.0,4.0,ryan.l@email.com,555-0123,13,False,False,False,False,False
+24,Megan,Walker,36.0,Female,Marketing,Houston,TX,2019-12-10,73000.0,3.9,megan.w@email.com,555-0124,7,False,False,False,False,False
+25,Kevin,Hall,44.0,Male,Engineering,San Francisco,CA,2018-04-18,96000.0,4.5,kevin.h@email.com,555-0125,19,False,False,False,False,False
+26,Rachel,Allen,30.0,Female,Sales,New York,NY,2020-04-18,76000.0,3.7,rachel.a@email.com,555-0126,5,False,False,False,False,False
+27,Brandon,Young,36.0,Male,Hr,Los Angeles,CA,2019-08-05,64000.0,3.0,brandon.y@email.com,555-0127,4,False,False,False,False,False
+28,Amber,Hernandez,34.0,Female,Marketing,Chicago,IL,2017-08-05,70000.0,4.1,amber.h@email.com,555-0128,10,False,False,False,False,False
+29,Justin,King,52.0,Male,Engineering,Houston,TX,2016-11-22,101000.0,4.8,justin.k@email.com,555-0129,28,False,False,False,False,False
+30,Tiffany,Wright,36.0,Female,Sales,San Francisco,CA,2020-11-22,79000.0,4.0,tiffany.w@email.com,555-0130,6,False,False,False,False,False
+31,Tyler,Lopez,39.0,Male,Hr,New York,NY,2019-03-14,66000.0,3.5,tyler.l@email.com,555-0131,11,False,False,False,False,False
+32,Kayla,Hill,36.0,Female,Engineering,Los Angeles,CA,2018-03-14,89000.0,4.3,kayla.h@email.com,555-0132,13,False,False,False,False,False
+33,Aaron,Scott,46.0,Male,Marketing,Chicago,IL,2017-07-08,83000.0,4.0,aaron.s@email.com,555-0133,20,False,False,False,False,False
+34,Brittany,Green,28.0,Female,Sales,Houston,TX,2021-07-08,68000.0,3.6,brittany.g@email.com,555-0134,3,False,False,False,False,False
+35,Nathan,Adams,36.0,Male,Engineering,San Francisco,CA,2020-09-30,94000.0,4.4,nathan.a@email.com,555-0135,17,False,False,False,False,False
+36,Samantha,Baker,31.0,Female,Sales,New York,NY,2019-09-30,77000.0,3.8,sam.b@email.com,555-0136,7,False,False,False,False,False
+37,Patrick,Gonzalez,43.0,Male,Hr,Los Angeles,CA,2018-05-17,62000.0,3.2,patrick.g@email.com,555-0137,15,False,False,False,False,False
+38,Danielle,Nelson,36.0,Female,Engineering,Chicago,IL,2020-05-17,90000.0,4.1,danielle.n@email.com,555-0138,9,False,False,False,False,False
+39,Sean,Carter,36.0,Male,Marketing,Houston,TX,2016-01-29,74000.0,3.9,sean.c@email.com,555-0139,12,False,False,False,False,False
+40,Heather,Mitchell,50.0,Female,Sales,San Francisco,CA,2017-01-29,128000.0,4.7,heather.m@email.com,555-0140,24,False,False,True,False,False
+41,Eric,Perez,29.0,Male,Hr,New York,NY,2021-06-11,34000.0,3.4,eric.p@email.com,555-0141,4,False,False,True,False,False
+42,Courtney,Roberts,33.0,Female,Engineering,Los Angeles,CA,2019-06-11,81000.0,4.0,courtney.r@email.com,555-0142,8,False,False,False,False,False
+43,Derek,Turner,47.0,Male,Marketing,Chicago,IL,2017-10-03,86000.0,4.2,derek.t@email.com,555-0143,21,False,False,False,False,False
+44,Vanessa,Phillips,36.0,Female,Sales,Houston,TX,2020-10-03,75000.0,3.7,vanessa.p@email.com,555-0144,6,False,False,False,False,False
+45,Gregory,Campbell,40.0,Male,Engineering,San Francisco,CA,2019-12-20,97000.0,4.6,greg.c@email.com,555-0145,18,False,False,False,False,False
+46,Christina,Parker,26.0,Female,Hr,New York,NY,2018-12-20,58000.0,2.9,christina.p@email.com,555-0146,2,False,False,False,False,False
+47,Travis,Evans,36.0,Male,Marketing,Los Angeles,CA,2020-04-07,71000.0,3.5,travis.e@email.com,555-0147,5,False,False,False,False,False
+48,Melissa,Edwards,35.0,Female,Sales,Chicago,IL,2017-04-07,80000.0,4.0,melissa.e@email.com,555-0148,11,False,False,False,False,False
+49,Adam,Collins,53.0,Male,Engineering,Houston,TX,2016-07-14,99000.0,4.5,adam.c@email.com,555-0149,27,False,False,False,False,False
+50,Lauren,Stewart,30.0,Female,Hr,San Francisco,CA,2021-07-14,60000.0,3.1,lauren.s@email.com,555-0150,4,False,False,False,False,False
+57,Carlos,Ramirez,38.0,Male,Sales,New York,NY,2019-02-14,88000.0,4.1,carlos.r@email.com,555-0151,10,False,False,False,False,False
+58,Olivia,Morris,27.0,Female,Marketing,Los Angeles,CA,2020-02-14,67000.0,4.0,olivia.m@email.com,555-0152,3,False,False,False,False,False
+59,Benjamin,Rogers,42.0,Male,Engineering,Chicago,IL,2018-10-28,93000.0,4.3,ben.r@email.com,555-0153,16,False,False,False,False,False
+60,Angela,Reed,31.0,Female,Hr,Houston,TX,2019-10-28,62000.0,3.4,angela.r@email.com,555-0154,5,False,False,False,False,False

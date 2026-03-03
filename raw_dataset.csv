@@ -1,0 +1,61 @@
+employee_id,first_name,last_name,age,gender,department,city,state,hire_date,salary,performance_score,email,phone,years_experience
+1,  John,Smith,35,Male,Engineering,New York,NY,2020-01-15,85000,4.2,john.smith@email.com,555-0101,10
+2,jane,  Doe,28,Female,Marketing,new york,ny,15-Jan-2019,72000,3.8,jane.doe@email.com,555-0102,5
+3,Robert,JOHNSON,45,Male,Sales,Los Angeles,CA,2018/03/22,95000,4.5,robert.j@email.com,555-0103,20
+4,Emily,Williams,N/A,Female,Engineering,  chicago,IL,03.15.2021,88000,4.0,emily.w@email.com,555-0104,8
+5,Michael,  Brown,32,Male,HR,Houston,TX,2019-07-01,67000,3.5,michael.b@email.com,555-0105,7
+6,Sarah,DAVIS,29,Female,Marketing,NEW YORK,NY,01-Mar-2020,71000,?,sarah.d@email.com,555-0106,4
+7,David,Miller,150,Male,Engineering,los angeles,ca,2017/11/30,92000,4.3,david.m@email.com,555-0107,15
+8,Lisa,Wilson,?,Female,Sales,Chicago,il,30-Nov-2018,NULL,3.9,lisa.w@email.com,555-0108,12
+9,James,Moore,38,Male,HR,houston,TX,2020/05/10,65000,3.2,james.m@email.com,555-0109,9
+10,Jennifer,Taylor,-,Female,Engineering,San Francisco,CA,10-May-2021,105000,4.7,jennifer.t@email.com,555-0110,14
+11,William,Anderson,55,Male,Sales,n.y.,NY,2016-08-20,9999999,4.1,william.a@email.com,555-0111,25
+12,  Jessica,Thomas,none,Female,marketing,Los Angeles,CA,20-Aug-2019,78000,3.6,jessica.t@email.com,555-0112,6
+13,Daniel,Jackson,42,Male,ENGINEERING,chicago,IL,2018/01/05,91000,N/A,daniel.j@email.com,555-0113,18
+14,Amanda,White,31,-,HR,Houston,tx,05.01.2020,63000,3.4,amanda.w@email.com,555-0114,5
+15,Christopher,Harris,twenty five,Male,Marketing,san francisco,CA,2021-03-15,69000,3.7,chris.h@email.com,555-0115,3
+16,Michelle,Martin,36,Female,Sales,New York,NY,15-Mar-2017,87000,4.4,michelle.m@email.com,555-0116,11
+17,Matthew,Garcia,48,Male,Engineering,LOS ANGELES,ca,2019/09/12,98000,4.6,matt.g@email.com,555-0117,22
+18,Laura,  Martinez,27,Female,HR,Chicago,IL,12-Sep-2020,61000,3.1,laura.m@email.com,555-0118,3
+19,Andrew,Robinson,NULL,Male,marketing,Houston,TX,2017/06/25,999,3.8,andrew.r@email.com,555-0119,8
+20,Stephanie,Clark,33,Female,Sales,san francisco,ca,25-Jun-2018,82000,4.0,steph.c@email.com,555-0120,9
+21,joshua,Rodriguez,41,Male,Engineering,New York,ny,2020/02/28,93000,4.2,josh.r@email.com,555-0121,16
+22,Nicole,Lewis,  26  ,Female,HR,los angeles,CA,28-Feb-2021,59000,3.3,nicole.l@email.com,555-0122,2
+23,Ryan,Lee,37,Male,Sales,CHICAGO,il,2016/12/10,84000,?,ryan.l@email.com,555-0123,13
+24,Megan,Walker,999,Female,marketing,Houston,tx,10-Dec-2019,73000,3.9,megan.w@email.com,555-0124,7
+25,Kevin,Hall,44,Male,Engineering,San Francisco,CA,2018-04-18,96000,4.5,kevin.h@email.com,555-0125,19
+26,Rachel,Allen,30,Female,Sales,new york,NY,18-Apr-2020,76000,3.7,rachel.a@email.com,555-0126,5
+27,Brandon,  Young,N/A,Male,HR,Los Angeles,CA,2019/08/05,64000,3.0,brandon.y@email.com,555-0127,4
+28,Amber,Hernandez,34,Female,MARKETING,chicago,IL,05-Aug-2017,70000,4.1,amber.h@email.com,555-0128,10
+29,Justin,King,52,Male,engineering,Houston,TX,2016-11-22,101000,4.8,justin.k@email.com,555-0129,28
+30,Tiffany,Wright,?,Female,Sales,SAN FRANCISCO,ca,22-Nov-2020,79000,-,tiffany.w@email.com,555-0130,6
+31,Tyler,Lopez,39,Male,HR,New York,NY,2019/03/14,66000,3.5,tyler.l@email.com,555-0131,11
+32,Kayla,Hill,  ,Female,Engineering,los angeles,CA,14-Mar-2018,89000,4.3,kayla.h@email.com,555-0132,13
+33,Aaron,Scott,46,Male,marketing,Chicago,il,2017/07/08,83000,N/A,aaron.s@email.com,555-0133,20
+34,Brittany,Green,28,Female,Sales,houston,TX,08-Jul-2021,68000,3.6,brittany.g@email.com,555-0134,3
+35,Nathan,Adams,NULL,Male,Engineering,San Francisco,CA,2020-09-30,94000,4.4,nathan.a@email.com,555-0135,17
+36,Samantha,Baker,31,Female,SALES,n.y.,ny,30-Sep-2019,77000,3.8,sam.b@email.com,555-0136,7
+37,Patrick,Gonzalez,43,-,HR,Los Angeles,CA,2018/05/17,62000,3.2,patrick.g@email.com,555-0137,15
+38,Danielle,Nelson,none,Female,Engineering,chicago,IL,17-May-2020,90000,4.1,danielle.n@email.com,555-0138,9
+39,Sean,Carter,36,Male,Marketing,Houston,tx,2016/01/29,74000,3.9,sean.c@email.com,555-0139,12
+40,Heather,Mitchell,50,Female,Sales,san francisco,ca,29-Jan-2017,9999999,4.7,heather.m@email.com,555-0140,24
+41,Eric,  Perez,29,Male,HR,New York,NY,2021/06/11,-5000,3.4,eric.p@email.com,555-0141,4
+42,Courtney,Roberts,33,Female,engineering,LOS ANGELES,CA,11-Jun-2019,81000,?,courtney.r@email.com,555-0142,8
+43,Derek,Turner,47,Male,Marketing,Chicago,IL,2017-10-03,86000,4.2,derek.t@email.com,555-0143,21
+44,Vanessa,Phillips,N/A,Female,Sales,Houston,TX,03-Oct-2020,75000,3.7,vanessa.p@email.com,555-0144,6
+45,Gregory,Campbell,40,Male,ENGINEERING,san francisco,CA,2019/12/20,97000,4.6,greg.c@email.com,555-0145,18
+46,Christina,Parker,26,Female,HR,new york,ny,20-Dec-2018,58000,2.9,christina.p@email.com,555-0146,2
+47,Travis,Evans,?,Male,marketing,Los Angeles,CA,2020-04-07,71000,3.5,travis.e@email.com,555-0147,5
+48,Melissa,Edwards,35,Female,Sales,CHICAGO,il,07-Apr-2017,80000,4.0,melissa.e@email.com,555-0148,11
+49,Adam,Collins,53,Male,Engineering,Houston,TX,2016/07/14,99000,4.5,adam.c@email.com,555-0149,27
+50,Lauren,Stewart,30,Female,HR,San Francisco,CA,14-Jul-2021,60000,3.1,lauren.s@email.com,555-0150,4
+1,  John,Smith,35,Male,Engineering,New York,NY,2020-01-15,85000,4.2,john.smith@email.com,555-0101,10
+2,jane,  Doe,28,Female,Marketing,new york,ny,15-Jan-2019,72000,3.8,jane.doe@email.com,555-0102,5
+3,Robert,JOHNSON,45,Male,Sales,Los Angeles,CA,2018/03/22,95000,4.5,robert.j@email.com,555-0103,20
+16,Michelle,Martin,36,Female,Sales,New York,NY,15-Mar-2017,87000,4.4,michelle.m@email.com,555-0116,11
+17,Matthew,Garcia,48,Male,Engineering,LOS ANGELES,ca,2019/09/12,98000,4.6,matt.g@email.com,555-0117,22
+25,Kevin,Hall,44,Male,Engineering,San Francisco,CA,2018-04-18,96000,4.5,kevin.h@email.com,555-0125,19
+57,Carlos,Ramirez,38,Male,Sales,n.y.,NY,2019-02-14,88000,4.1,carlos.r@email.com,555-0151,10
+58,Olivia,Morris,27,Female,marketing,los angeles,ca,14-Feb-2020,67000,N/A,olivia.m@email.com,555-0152,3
+59,Benjamin,Rogers,42,Male,Engineering,Chicago,IL,2018/10/28,93000,4.3,ben.r@email.com,555-0153,16
+60,Angela,Reed,31,Female,HR,HOUSTON,TX,28-Oct-2019,62000,3.4,angela.r@email.com,555-0154,5
